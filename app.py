@@ -121,7 +121,7 @@ DEFAULT_DRIVERS = [
     {"name": "Sam Markham", "email": "markhamsj28@gmail.com", "phone": "(320) 552-3232", "available": True, "home_city": "Brownton, MN", "mn_only": False},
     {"name": "James McCormick", "email": "mcjim7773@msn.com", "phone": "(612) 554-3877", "available": True, "home_city": "Waverly, MN", "mn_only": False},
     {"name": "Tyler Mertens", "email": "tmertens34@gmail.com", "phone": "(715) 559-0382", "available": True, "home_city": "Baldwin, WI", "mn_only": False},
-    {"name": "Nicholis Young", "email": ""nicholasyoung76@yahoo.com", "phone": "(302) 244-8010", "available": True, "home_city": "Alexandria, MN", "mn_only": False},
+   {"name": "Nicholis Young", "email": "nicholasyoung76@yahoo.com", "phone": "(302) 244-8010", "available": True, "home_city": "Alexandria, MN", "mn_only": False},
 ]
 
 # --- SESSION STATE INITIALIZATION ---
