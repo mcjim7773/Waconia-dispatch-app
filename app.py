@@ -23,7 +23,6 @@ st.set_page_config(
     page_icon=logo_img,
     layout="wide"
 )
-
 # --- CSS STYLING ---
 st.markdown("""
     <style>
