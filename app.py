@@ -79,7 +79,7 @@ def test_smtp_connection(sender_email, raw_password, smtp_server="smtp.gmail.com
 
 # --- EMAIL CONFIG SIDEBAR INPUT ---
 st.sidebar.header("📧 Email Configuration")
-SENDER_EMAIL = st.sidebar.text_input("Sender Email", value="mcjim7773@gmail.com")
+SENDER_EMAIL = st.sidebar.text_input("Sender Email", value="waconiadispatch@gmail.com")
 SENDER_PASSWORD = st.sidebar.text_input("Gmail App Password", type="password", value=os.getenv("SENDER_PASSWORD", ""))
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
