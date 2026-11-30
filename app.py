@@ -252,7 +252,7 @@ def send_driver_email(driver_email, driver_name, assigned_orders, custom_message
                 f"style='max-width: 100%; height: auto; border: 1px solid #ccc; display: block;' />"
                 f"</div>"
             )
-
+        html_parts.append('<br><br><img src="cid:waconia_logo" alt="Waconia Transport Inc." width="160">')
         html_parts.append("</body></html>")
         msg_alt.attach(MIMEText("".join(html_parts), "html"))
 
@@ -261,7 +261,14 @@ def send_driver_email(driver_email, driver_name, assigned_orders, custom_message
             mime_img.add_header("Content-ID", f"<{item['cid']}>")
             mime_img.add_header("Content-Disposition", "inline", filename=item["filename"])
             msg.attach(mime_img)
-
+        try:
+            with open("logo.png", "rb") as f:
+                logo_part = MIMEImage(f.read(), _subtype="png")
+                logo_part.add_header("Content-ID", "<waconia_logo>")
+                logo_part.add_header("Content-Disposition", "inline", filename="logo.png")
+                msg.attach(logo_part)
+        except Exception:
+            pass
         if int(SMTP_PORT) == 465:
             server = smtplib.SMTP_SSL(SMTP_SERVER, 465, timeout=15)
             server.login(SENDER_EMAIL, app_password)
